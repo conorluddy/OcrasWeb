@@ -1,0 +1,15 @@
+oc-surface {
+  display: block;
+  padding-block: var(--space-9);
+  border-top: var(--border-hair);
+}
+oc-surface[tone="panel"] {
+  background: linear-gradient(to bottom, rgba(19,19,22,0.6), transparent);
+}
+oc-surface[tone="accent"] {
+  background: var(--color-accent-wash);
+}
+oc-surface[flush="top"] { border-top: 0; padding-top: 0; }
+oc-surface[flush="bottom"] { padding-bottom: 0; }
+
+.oc-surface__inner > * + * { margin-top: var(--space-5); }

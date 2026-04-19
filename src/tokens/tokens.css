@@ -1,0 +1,54 @@
+:root {
+  --color-bg: #0a0a0b;
+  --color-panel: #131316;
+  --color-panel-2: #1c1c20;
+  --color-ink: #eeeeee;
+  --color-ink-dim: #8a8a8e;
+  --color-ink-faint: #48484c;
+  --color-hair: #26262a;
+  --color-accent: #ff5b1f;
+  --color-accent-halo: rgba(255, 91, 31, 0.18);
+  --color-accent-wash: rgba(255, 91, 31, 0.05);
+  --color-state-eating: #4cd964;
+  --color-state-fasting: var(--color-accent);
+
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'Azeret Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --text-hero: clamp(44px, 6vw, 72px);
+  --text-h1: 38px;
+  --text-h2: 22px;
+  --text-h3: 17px;
+  --text-body: 14px;
+  --text-small: 13px;
+  --text-label: 10px;
+  --text-micro: 9px;
+
+  --track-tight: -0.02em;
+  --track-snug: -0.01em;
+  --track-wide: 0.12em;
+  --track-wider: 0.14em;
+  --track-widest: 0.18em;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+  --border-hair: 1px solid var(--color-hair);
+
+  --wrap-narrow: 720px;
+  --wrap-default: 920px;
+  --wrap-wide: 1120px;
+}

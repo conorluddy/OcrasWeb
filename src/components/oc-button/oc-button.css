@@ -1,0 +1,29 @@
+oc-button { display: inline-block; }
+.oc-button__inner {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: var(--track-wide);
+  text-transform: uppercase;
+  padding: 12px 20px;
+  border-radius: var(--radius-pill);
+  transition: transform 120ms ease, background 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+.oc-button__inner:hover { transform: translateY(-1px); color: inherit; }
+
+.oc-button--primary {
+  background: var(--color-accent);
+  color: #0a0a0b;
+  box-shadow: 0 0 0 3px var(--color-accent-halo);
+}
+.oc-button--primary:hover { background: #ff7040; color: #0a0a0b; }
+
+.oc-button--ghost {
+  background: transparent;
+  color: var(--color-ink);
+  border: 1px solid var(--color-hair);
+}
+.oc-button--ghost:hover { border-color: var(--color-ink-dim); color: var(--color-ink); }

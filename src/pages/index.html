@@ -1,0 +1,140 @@
+<!-- meta:title=Ocras — Set a window. Glance at a widget. -->
+<!-- meta:description=A minimal, widget-first fasting app for iOS 26 and watchOS 26. No notifications, no dashboards, no streak-shaming — just a schedule and a glance. -->
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head }}
+</head>
+<body>
+  {{> header }}
+
+  <main>
+    <oc-hero>
+      <div class="oc-hero__inner">
+        <div class="oc-hero__copy">
+          <oc-eyebrow>Ocras · v1</oc-eyebrow>
+          <h1>Set a window.<br>Glance at a widget.</h1>
+          <p class="lede">A minimal, widget-first fasting app for iOS 26 and watchOS 26. The app configures the schedule — the Home Screen, Lock Screen and Watch tell you where you are in the day.</p>
+          <div class="oc-hero__cta">
+            <oc-button variant="primary" href="#">App Store</oc-button>
+            <oc-button variant="ghost" href="#features">How it works</oc-button>
+          </div>
+        </div>
+        <div class="oc-hero__mock">
+          <oc-phone-mockup width="280" alt="Ocras widgets rendered on an iPhone Home Screen">
+            <div style="padding:14px 22px 0;display:flex;justify-content:space-between;font-family:'Azeret Mono',monospace;font-size:11px;letter-spacing:0.06em;color:#eee;">
+              <span>9:41</span>
+              <span style="opacity:0.7;">●●●● 100%</span>
+            </div>
+            <div style="padding:40px 22px 10px;font-family:'Azeret Mono',monospace;font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:#ff5b1f;">OCRAS · TODAY</div>
+            <div style="display:flex;justify-content:center;padding:6px 0;">
+              <oc-widget-b1 size="small" preset="16:8" wordmark></oc-widget-b1>
+            </div>
+            <div style="display:flex;justify-content:center;padding:8px 0;">
+              <oc-widget-a1 size="small" preset="16:8"></oc-widget-a1>
+            </div>
+            <div style="display:flex;justify-content:center;padding:8px 0;">
+              <oc-widget-b3 size="small" preset="16:8"></oc-widget-b3>
+            </div>
+            <div style="margin-top:auto;padding:14px 22px;font-family:'Azeret Mono',monospace;font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#48484c;text-align:center;">SCHEDULE · M T W T F S S</div>
+          </oc-phone-mockup>
+        </div>
+      </div>
+    </oc-hero>
+
+    <oc-surface id="features">
+      <oc-eyebrow>What it is</oc-eyebrow>
+      <h2>Three things, then we got out of the way.</h2>
+      <div class="oc-card-grid" style="margin-top: var(--space-6);">
+        <oc-card eyebrow="01" title="Widget is the product">
+          <p>Home Screen, Lock Screen, Apple Watch. If a feature can't live in a widget, it probably doesn't belong in v1.</p>
+        </oc-card>
+        <oc-card eyebrow="02" title="Zero notifications">
+          <p>Ever. The app never reaches out. No streak-shaming, no onboarding funnels, no engagement loops.</p>
+        </oc-card>
+        <oc-card eyebrow="03" title="Ambient, not active">
+          <p>Fasting state is derived from your schedule and the wall clock. No tapping required to start or stop.</p>
+        </oc-card>
+      </div>
+    </oc-surface>
+
+    <oc-surface id="surfaces" tone="panel">
+      <oc-eyebrow>Surfaces</oc-eyebrow>
+      <h2>Where Ocras lives.</h2>
+      <div class="oc-card-grid" style="margin-top: var(--space-6);">
+        <oc-card title="Home Screen">
+          <p class="mono ink-faint" style="font-size: var(--text-label); letter-spacing: var(--track-wide); text-transform: uppercase;">Small · Medium</p>
+          <p>Time remaining in the current eating or fasting window, with a single geometric accent — bar or ring.</p>
+        </oc-card>
+        <oc-card title="Lock Screen">
+          <p class="mono ink-faint" style="font-size: var(--text-label); letter-spacing: var(--track-wide); text-transform: uppercase;">Circular · Rectangular</p>
+          <p>Glanceable state at wake. No taps, no launches — the information is already on the screen.</p>
+        </oc-card>
+        <oc-card title="Apple Watch">
+          <p class="mono ink-faint" style="font-size: var(--text-label); letter-spacing: var(--track-wide); text-transform: uppercase;">Corner · Circular</p>
+          <p>Complications on the face you already look at forty times a day. No separate watch UI to learn.</p>
+        </oc-card>
+        <oc-card title="In-app">
+          <p class="mono ink-faint" style="font-size: var(--text-label); letter-spacing: var(--track-wide); text-transform: uppercase;">Landing · Settings</p>
+          <p>Per-weekday eating windows, configured to the minute. 16:8, 18:6, 20:4 and OMAD presets. That's it.</p>
+        </oc-card>
+      </div>
+    </oc-surface>
+
+    <oc-surface id="widgets" wrap="wide">
+      <oc-eyebrow>Widget explorations · v4 eclipse</oc-eyebrow>
+      <h2>Eight takes on two circles.</h2>
+      <p class="ink-dim" style="max-width: 56ch; font-size: 15px; margin-top: var(--space-3);">The inner disc sweeps across the outer. When they overlap, you're eating; when the inner is outside, you're fasting. Row&nbsp;A reads state from pure geometry. Row&nbsp;B pairs the eclipse with typography.</p>
+
+      <div class="oc-widget-gallery" style="margin-top: var(--space-6);">
+        <div class="oc-widget-gallery__row">
+          <div class="oc-widget-gallery__cell">
+            <div class="oc-widget-gallery__meta"><span>A1</span><span>Linear Eclipse</span></div>
+            <oc-widget-a1 preset="16:8" wordmark></oc-widget-a1>
+          </div>
+          <div class="oc-widget-gallery__cell">
+            <div class="oc-widget-gallery__meta"><span>A2</span><span>Orbital</span></div>
+            <oc-widget-a2 preset="16:8" wordmark></oc-widget-a2>
+          </div>
+          <div class="oc-widget-gallery__cell">
+            <div class="oc-widget-gallery__meta"><span>A3</span><span>Inverted · Braun</span></div>
+            <oc-widget-a3 preset="16:8"></oc-widget-a3>
+          </div>
+          <div class="oc-widget-gallery__cell">
+            <div class="oc-widget-gallery__meta"><span>A4</span><span>Twin Rings</span></div>
+            <oc-widget-a4 preset="16:8" wordmark></oc-widget-a4>
+          </div>
+          <div class="oc-widget-gallery__cell">
+            <div class="oc-widget-gallery__meta"><span>B1</span><span>Hero Number Inside</span></div>
+            <oc-widget-b1 preset="16:8" wordmark></oc-widget-b1>
+          </div>
+          <div class="oc-widget-gallery__cell">
+            <div class="oc-widget-gallery__meta"><span>B2</span><span>Leading-Edge Now</span></div>
+            <oc-widget-b2 preset="16:8"></oc-widget-b2>
+          </div>
+          <div class="oc-widget-gallery__cell">
+            <div class="oc-widget-gallery__meta"><span>B3</span><span>Eclipse + Dot Ring</span></div>
+            <oc-widget-b3 preset="16:8" wordmark></oc-widget-b3>
+          </div>
+          <div class="oc-widget-gallery__cell">
+            <div class="oc-widget-gallery__meta"><span>B4</span><span>Off-Screen Wait</span></div>
+            <oc-widget-b4 preset="16:8"></oc-widget-b4>
+          </div>
+        </div>
+      </div>
+    </oc-surface>
+
+    <oc-surface tone="accent">
+      <oc-eyebrow>Principles</oc-eyebrow>
+      <h2>Less, but sharper.</h2>
+      <p class="ink-dim" style="max-width: 56ch; font-size: 15px;">Existing fasting apps are engagement-driven — notifications, streaks-as-dopamine, onboarding funnels. Ocras inverts the relationship. The app never reaches out. The widget tells you where you are in your day at a glance. When you want to change something, you open the app; otherwise it stays quiet.</p>
+      <div style="display: flex; gap: var(--space-3); flex-wrap: wrap; margin-top: var(--space-6);">
+        <oc-button variant="primary" href="#">Get on TestFlight</oc-button>
+        <oc-button variant="ghost" href="/privacy.html">Privacy policy</oc-button>
+      </div>
+    </oc-surface>
+  </main>
+
+  {{> footer }}
+</body>
+</html>

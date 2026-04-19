@@ -1,0 +1,8 @@
+oc-phone-mockup {
+  display: inline-block;
+  position: relative;
+  text-align: center;
+}
+oc-phone-mockup .oc-phone {
+  position: relative;
+}

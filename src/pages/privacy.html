@@ -1,0 +1,51 @@
+<!-- meta:title=Ocras — Privacy Policy -->
+<!-- meta:description=Ocras collects no personal data. No analytics, no tracking, no third-party services. -->
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head }}
+</head>
+<body>
+  {{> header }}
+
+  <main>
+    <oc-surface flush="top" wrap="narrow">
+      <div style="padding-top: var(--space-9);">
+        <oc-eyebrow>Legal · 01</oc-eyebrow>
+        <h1 style="margin-top: var(--space-3);">Privacy policy</h1>
+        <p class="mono ink-faint" style="font-size: var(--text-label); letter-spacing: var(--track-wide); text-transform: uppercase; margin-top: var(--space-3);">Last updated · 2026-04-18</p>
+      </div>
+
+      <div class="stack-lg" style="margin-top: var(--space-7); max-width: 62ch;">
+        <section>
+          <h2>Short version</h2>
+          <p>Ocras collects no personal data. There is no account, no sign-up, no analytics, and no tracking. Your schedule and fast history stay on your device.</p>
+        </section>
+
+        <section>
+          <h2>What stays on your device</h2>
+          <p>Your weekday eating-window schedule, presets, and automatically-recorded fast history are stored locally in a SwiftData container shared between the Ocras app, the widget extension, and the Apple Watch app. If you have iCloud enabled for Ocras in Settings, Apple may replicate that container to your other Apple devices via iCloud — that replication happens under your Apple ID, not through any Ocras server.</p>
+        </section>
+
+        <section>
+          <h2>What Ocras does not do</h2>
+          <ul class="stack" style="padding-left: 1.25em; list-style: disc; color: #c5c5c7;">
+            <li>No analytics SDKs, no tracking pixels, no crash reporters.</li>
+            <li>No advertising identifiers are read or written.</li>
+            <li>No push notifications — ever. There is no notification permission prompt because the app does not request one.</li>
+            <li>No data is sold, shared, or transmitted to any third party.</li>
+            <li>No data is sent to the developer.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Contact</h2>
+          <p>Questions about this policy: open an issue on <a href="https://github.com/conorluddy/OcrasWeb/issues" class="accent" rel="noopener">GitHub</a>.</p>
+        </section>
+      </div>
+    </oc-surface>
+  </main>
+
+  {{> footer }}
+</body>
+</html>

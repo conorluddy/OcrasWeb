@@ -1,0 +1,48 @@
+/* Shared styles for all Ocras widget variants. */
+oc-widget-a1, oc-widget-a2, oc-widget-a3, oc-widget-a4,
+oc-widget-b1, oc-widget-b2, oc-widget-b3, oc-widget-b4 {
+  display: inline-block;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+.oc-widget__tile {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  color: var(--_fg, #f3eee4);
+  background: var(--_bg, #0f0f10);
+}
+.oc-widget__tile svg { position: absolute; inset: 0; }
+.oc-widget__label {
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.oc-widget__row {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.oc-widget__row--small { left: 12px; right: 12px; }
+.oc-widget__row--top { top: 14px; }
+.oc-widget__row--top-small { top: 10px; }
+.oc-widget__row--bottom { bottom: 14px; }
+.oc-widget__row--bottom-small { bottom: 10px; }
+.oc-widget__hero-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.oc-widget__hero-value {
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}

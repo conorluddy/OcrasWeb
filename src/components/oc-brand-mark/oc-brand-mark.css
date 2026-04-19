@@ -1,0 +1,21 @@
+oc-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.oc-brand-mark__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 0 3px var(--color-accent-halo);
+}
+.oc-brand-mark__name {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: var(--track-wide);
+  text-transform: uppercase;
+  color: var(--color-ink);
+}
+.oc-brand-mark__name span { color: var(--color-ink-dim); }
